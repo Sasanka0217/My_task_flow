@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyTaskFlow"
+        tools:targetApi="31">
+        
+        <!-- Splash Activity (Launcher) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MyTaskFlow">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Onboarding Activity -->
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Login Activity -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Sign Up Activity -->
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Reset Password Activity -->
+        <activity
+            android:name=".ResetPasswordActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- OTP Activity -->
+        <activity
+            android:name=".OtpActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- New Project Activity -->
+        <activity
+            android:name=".NewProjectActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Add Task Activity -->
+        <activity
+            android:name=".AddTaskActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Schedule Meeting Activity -->
+        <activity
+            android:name=".ScheduleMeetingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Join Meeting Activity -->
+        <activity
+            android:name=".JoinMeetingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Add Member Activity -->
+        <activity
+            android:name=".AddMemberActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Import Project Activity -->
+        <activity
+            android:name=".ImportProjectActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Project Templates Activity -->
+        <activity
+            android:name=".ProjectTemplatesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Performance Statistics Activity -->
+        <activity
+            android:name=".PerformanceStatisticsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Skills Management Activity -->
+        <activity
+            android:name=".SkillsManagementActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+        
+        <!-- Achievements Activity -->
+        <activity
+            android:name=".AchievementsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MyTaskFlow" />
+            
+    </application>
+
+</manifest>
